@@ -1,0 +1,51 @@
+# ===============================
+# System / OS
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Python / Backend
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+
+# ===============================
+# Secrets (NEVER COMMIT)
+# ===============================
+.env
+authkey.json
+backend/authkey.json
+
+# ===============================
+# Backend Generated Data
+# ===============================
+backend/data/cache/
+backend/data/exports/
+backend/data/vector_store/
+
+# ===============================
+# Node / Frontend
+# ===============================
+node_modules/
+dist/
+build/
+.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===============================
+# Docker
+# ===============================
+*.log
+
+# ===============================
+# IDE / Editors
+# ===============================
+.vscode/
+.idea/
+*.swp
+*.swo
